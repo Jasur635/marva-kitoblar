@@ -1,0 +1,21 @@
+# /etc/systemd/system/marva.service
+[Unit]
+Description=Marva Kitoblar (gunicorn)
+After=network.target
+
+[Service]
+User=marva
+Group=www-data
+WorkingDirectory=/srv/marva
+RuntimeDirectory=marva
+EnvironmentFile=/srv/marva/.env
+ExecStart=/srv/marva/.venv/bin/gunicorn config.wsgi:application \
+    --bind unix:/run/marva/gunicorn.sock \
+    --workers 3 \
+    --timeout 60 \
+    --access-logfile - \
+    --error-logfile -
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

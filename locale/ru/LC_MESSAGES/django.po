@@ -1,0 +1,740 @@
+# Marva Kitoblar — ru tarjimalari.
+# Yangi matn qo'shilsa: python manage.py makemessages -l ru, keyin compilemessages.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Marva Kitoblar\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "0 = straight ahead. Positive = up, negative = down."
+msgstr "0 = прямо. Положительное — вверх, отрицательное — вниз."
+
+msgid "0 = the middle of the photo. Negative = left, positive = right."
+msgstr "0 = середина снимка. Отрицательное — влево, положительное — вправо."
+
+msgid "3D tour"
+msgstr "3D-тур"
+
+msgid "3D tour of the store. Drag to look around."
+msgstr "3D-тур по магазину. Потяните, чтобы осмотреться."
+
+msgid "3–20 characters: Latin letters, digits and underscore (_)."
+msgstr "3–20 символов: латинские буквы, цифры и подчёркивание (_)."
+
+msgid "A category cannot be placed inside itself."
+msgstr "Раздел нельзя поместить внутрь самого себя."
+
+msgid "A page of this site, e.g. /#contact or /catalog/"
+msgstr "Страница этого сайта, например /#contact или /catalog/"
+
+msgid "A panorama taken with the phone's Panorama mode. Very large images are reduced automatically."
+msgstr "Снимок, сделанный в режиме «Панорама» на телефоне. Очень большие изображения уменьшаются автоматически."
+
+msgid "A sign cannot lead to the same point."
+msgstr "Метка не может вести в ту же точку."
+
+msgid "A vertical portrait photo works best (for example 800×1000)."
+msgstr "Лучше всего подходит вертикальное портретное фото (например, 800×1000)."
+
+msgid "Access denied"
+msgstr "Доступ запрещён"
+
+msgid "Add your favourite book to your own library."
+msgstr "Пополните свою библиотеку любимой книгой."
+
+msgid "Added"
+msgstr "Добавлено"
+
+msgid "Address"
+msgstr "Адрес"
+
+msgid "Address (English)"
+msgstr "Адрес (английский)"
+
+msgid "Address (Russian)"
+msgstr "Адрес (русский)"
+
+msgid "Address (Uzbek)"
+msgstr "Адрес (узбекский)"
+
+msgid "Address and working hours"
+msgstr "Адрес и часы работы"
+
+msgid "Admin panel"
+msgstr "Панель управления"
+
+msgid "Admin permissions"
+msgstr "Права администратора"
+
+msgid "Advanced"
+msgstr "Дополнительно"
+
+msgid "All"
+msgstr "Все"
+
+msgid "All products"
+msgstr "Все товары"
+
+msgid "Already have an account?"
+msgstr "Уже есть аккаунт?"
+
+msgid "At least 6 characters."
+msgstr "Не менее 6 символов."
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Back to the catalog"
+msgstr "Вернуться в каталог"
+
+msgid "Block selected users"
+msgstr "Заблокировать выбранных пользователей"
+
+msgid "Book"
+msgstr "Книга"
+
+msgid "Book categories"
+msgstr "Разделы книг"
+
+msgid "Book sales"
+msgstr "Продажа книг"
+
+msgid "Book title or author..."
+msgstr "Название книги или автор..."
+
+msgid "Books and stationery"
+msgstr "Книги и канцтовары"
+
+msgid "Books and stationery: sales and printing services."
+msgstr "Книги и канцтовары: продажа и услуги печати."
+
+msgid "Books and stationery: sales and printing services. Since 2022."
+msgstr "Книги и канцтовары: продажа и услуги печати. С 2022 года."
+
+msgid "Call"
+msgstr "Позвонить"
+
+msgid "Catalog"
+msgstr "Каталог"
+
+msgid "Categories"
+msgstr "Разделы"
+
+msgid "Category"
+msgstr "Раздел"
+
+msgid "Choose a category."
+msgstr "Выберите раздел."
+
+msgid "Choose a username and a password. No phone number needed."
+msgstr "Придумайте имя пользователя и пароль. Номер телефона не нужен."
+
+msgid "Choose the point to go to."
+msgstr "Выберите точку для перехода."
+
+msgid "Comment"
+msgstr "Комментарий"
+
+msgid "Comments"
+msgstr "Комментарии"
+
+msgid "Contact"
+msgstr "Контакты"
+
+msgid "Contacts"
+msgstr "Контакты"
+
+msgid "Coverage (degrees)"
+msgstr "Охват (градусы)"
+
+msgid "Create account"
+msgstr "Создать аккаунт"
+
+msgid "Dates"
+msgstr "Даты"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Description (English)"
+msgstr "Описание (английский)"
+
+msgid "Description (Russian)"
+msgstr "Описание (русский)"
+
+msgid "Description (Uzbek)"
+msgstr "Описание (узбекский)"
+
+msgid "Direction (yaw)"
+msgstr "Направление (yaw)"
+
+msgid "Drag to look around, tap the arrows to move."
+msgstr "Потяните, чтобы осмотреться, нажимайте на стрелки, чтобы перемещаться."
+
+msgid "Edit in admin panel"
+msgstr "Изменить в панели управления"
+
+msgid "English"
+msgstr "Английский"
+
+msgid "Enter a link to a page of this site, starting with /"
+msgstr "Введите ссылку на страницу этого сайта, начиная с /"
+
+msgid "Enter a valid phone number."
+msgstr "Введите правильный номер телефона."
+
+msgid "Filled in automatically if left empty."
+msgstr "Если оставить пустым, заполнится автоматически."
+
+msgid "Footer menu"
+msgstr "Нижнее меню"
+
+msgid "For books. Leave empty for stationery."
+msgstr "Для книг. Для канцтоваров оставьте пустым."
+
+msgid "Full name"
+msgstr "Имя и фамилия"
+
+msgid "Full screen"
+msgstr "Во весь экран"
+
+msgid "Get in touch"
+msgstr "Свяжитесь с нами"
+
+msgid "Go to another point"
+msgstr "Перейти в другую точку"
+
+msgid "Go to home page"
+msgstr "На главную"
+
+msgid "Go to point"
+msgstr "Точка перехода"
+
+msgid "Height (pitch)"
+msgstr "Высота (pitch)"
+
+msgid "Hello"
+msgstr "Здравствуйте"
+
+msgid "Hidden from site"
+msgstr "Скрыто на сайте"
+
+msgid "Hide from site"
+msgstr "Скрыть на сайте"
+
+msgid "Hide selected comments"
+msgstr "Скрыть выбранные комментарии"
+
+msgid "Home"
+msgstr "Главная"
+
+msgid "Horizontal (look around)"
+msgstr "Горизонтальная (осмотреться вокруг)"
+
+msgid "How many degrees the panorama covers: 360 = a full circle, 180 = half. If the picture looks stretched or squeezed, adjust this number."
+msgstr "Сколько градусов охватывает панорама: 360 = полный круг, 180 = половина. Если изображение растянуто или сжато, измените это число."
+
+msgid "How to get coordinates"
+msgstr "Как получить координаты"
+
+msgid "If you have questions about books or stationery, write to us on Telegram or Instagram."
+msgstr "Если у вас есть вопросы о книгах или канцтоварах, напишите нам в Telegram или Instagram."
+
+msgid "Image"
+msgstr "Изображение"
+
+msgid "Image is too large. Maximum size is %(mb)s MB."
+msgstr "Изображение слишком большое. Максимальный размер — %(mb)s МБ."
+
+msgid "In Google Maps: Share → Embed a map → Copy HTML, then paste it here. Leave empty to hide the map."
+msgstr "В Google Картах: «Поделиться» → «Встраивание карт» → «Копировать HTML», затем вставьте сюда. Оставьте пустым, чтобы скрыть карту."
+
+msgid "In stock"
+msgstr "В наличии"
+
+msgid "In the same category"
+msgstr "Другие товары этого раздела"
+
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Interested in this item?"
+msgstr "Заинтересовал этот товар?"
+
+msgid "Label (English)"
+msgstr "Подпись (английский)"
+
+msgid "Label (Russian)"
+msgstr "Подпись (русский)"
+
+msgid "Label (Uzbek)"
+msgstr "Подпись (узбекский)"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Link name"
+msgstr "Имя ссылки"
+
+msgid "Loading..."
+msgstr "Загрузка..."
+
+msgid "Log in"
+msgstr "Войти"
+
+msgid "Log in to write comments about books."
+msgstr "Войдите, чтобы оставлять комментарии о книгах."
+
+msgid "Log out"
+msgstr "Выйти"
+
+msgid "Main menu"
+msgstr "Главное меню"
+
+msgid "Map"
+msgstr "Карта"
+
+msgid "Map embed link"
+msgstr "Ссылка на карту"
+
+msgid "Mark as in stock"
+msgstr "Отметить «В наличии»"
+
+msgid "Mark as out of stock"
+msgstr "Отметить «Нет в наличии»"
+
+msgid "Mark as sold"
+msgstr "Отметить «Продано»"
+
+msgid "Marva Kitoblar"
+msgstr ""
+
+msgid "Marva Kitoblar — books and stationery"
+msgstr "Marva Kitoblar — книги и канцтовары"
+
+msgid "Marva Kitoblar — home page"
+msgstr "Marva Kitoblar — главная страница"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Move the phone to look around"
+msgstr "Поворачивайте телефон, чтобы осмотреться"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Name (English)"
+msgstr "Название (английский)"
+
+msgid "Name (Russian)"
+msgstr "Название (русский)"
+
+msgid "Name (Uzbek)"
+msgstr "Название (узбекский)"
+
+msgid "New arrivals"
+msgstr "Новые поступления"
+
+msgid "New books are coming soon"
+msgstr "Новые книги скоро появятся"
+
+msgid "Next page"
+msgstr "Следующая страница"
+
+msgid "No account yet?"
+msgstr "Ещё нет аккаунта?"
+
+msgid "No comments yet. Be the first!"
+msgstr "Комментариев пока нет. Будьте первым!"
+
+msgid "No image uploaded yet."
+msgstr "Изображение ещё не загружено."
+
+msgid "No photo uploaded yet."
+msgstr "Фото ещё не загружено."
+
+msgid "Notebooks, pens, folders and other study supplies."
+msgstr "Тетради, ручки, папки и другие товары для учёбы."
+
+msgid "Nothing found"
+msgstr "Ничего не найдено"
+
+msgid "On site"
+msgstr "На сайте"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Open a catalog category"
+msgstr "Открыть раздел каталога"
+
+msgid "Open a page"
+msgstr "Открыть страницу"
+
+msgid "Open this point on the site while logged in as admin and click (without dragging) on the place where the sign should be. The yaw and pitch numbers appear at the bottom and are copied automatically."
+msgstr "Откройте эту точку на сайте, войдя как администратор, и нажмите (не перетаскивая) на место, где должна быть метка. Внизу появятся числа yaw и pitch, они копируются автоматически."
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "Our services"
+msgstr "Наши услуги"
+
+msgid "Our staff"
+msgstr "Наши сотрудники"
+
+msgid "Our team"
+msgstr "Наша команда"
+
+msgid "Out of stock"
+msgstr "Нет в наличии"
+
+msgid "Page link"
+msgstr "Ссылка на страницу"
+
+msgid "Page not found"
+msgstr "Страница не найдена"
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Panorama"
+msgstr "Панорама"
+
+msgid "Panorama type"
+msgstr "Тип панорамы"
+
+msgid "Parent category"
+msgstr "Родительский раздел"
+
+msgid "Phone"
+msgstr "Телефон"
+
+msgid "Photo"
+msgstr "Фото"
+
+msgid "Point:"
+msgstr "Точка:"
+
+msgid "Position"
+msgstr "Должность"
+
+msgid "Position (English)"
+msgstr "Должность (английский)"
+
+msgid "Position (Russian)"
+msgstr "Должность (русский)"
+
+msgid "Position (Uzbek)"
+msgstr "Должность (узбекский)"
+
+msgid "Preview"
+msgstr "Предпросмотр"
+
+msgid "Previous page"
+msgstr "Предыдущая страница"
+
+msgid "Printing"
+msgstr "Печать"
+
+msgid "Product"
+msgstr "Товар"
+
+msgid "Product type"
+msgstr "Тип товара"
+
+msgid "Products"
+msgstr "Товары"
+
+msgid "Publish comment"
+msgstr "Опубликовать"
+
+msgid "Russian"
+msgstr "Русский"
+
+msgid "Search"
+msgstr "Поиск"
+
+msgid "See all"
+msgstr "Смотреть все"
+
+msgid "See our shelves before you visit: look around, move between the sections and open the catalog right from the shelf."
+msgstr "Посмотрите наши полки ещё до визита: осмотритесь, переходите между отделами и открывайте каталог прямо с полки."
+
+msgid "Services"
+msgstr "Услуги"
+
+msgid "Share your opinion about this book..."
+msgstr "Поделитесь мнением об этой книге..."
+
+msgid "Show 3D tour on site"
+msgstr "Показывать 3D-тур на сайте"
+
+msgid "Show on site"
+msgstr "Показать на сайте"
+
+msgid "Show selected comments"
+msgstr "Показать выбранные комментарии"
+
+msgid "Sign"
+msgstr "Метка"
+
+msgid "Sign up"
+msgstr "Регистрация"
+
+msgid "Signs"
+msgstr "Метки"
+
+msgid "Signs on this panorama (arrows and links)"
+msgstr "Метки на этой панораме (стрелки и ссылки)"
+
+msgid "Site settings"
+msgstr "Настройки сайта"
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid "Sold"
+msgstr "Продано"
+
+msgid "Staff"
+msgstr "Сотрудники"
+
+msgid "Staff member"
+msgstr "Сотрудник"
+
+msgid "Staff members"
+msgstr "Сотрудники"
+
+msgid "Start direction (yaw)"
+msgstr "Начальное направление (yaw)"
+
+msgid "Start the 3D tour"
+msgstr "Начать 3D-тур"
+
+msgid "Start tilt (pitch)"
+msgstr "Начальный наклон (pitch)"
+
+msgid "Starting view"
+msgstr "Начальный вид"
+
+msgid "Stationery"
+msgstr "Канцтовары"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Subcategories"
+msgstr "Подразделы"
+
+msgid "Subcategory"
+msgstr "Подраздел"
+
+msgid "Tagline"
+msgstr "Слоган"
+
+msgid "Tagline (English)"
+msgstr "Слоган (английский)"
+
+msgid "Tagline (Russian)"
+msgstr "Слоган (русский)"
+
+msgid "Tagline (Uzbek)"
+msgstr "Слоган (узбекский)"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "The 3D tour is coming soon"
+msgstr "3D-тур скоро появится"
+
+msgid "The comment has been deleted."
+msgstr "Комментарий удалён."
+
+msgid "The comment is too short."
+msgstr "Комментарий слишком короткий."
+
+msgid "The image could not be loaded."
+msgstr "Не удалось загрузить изображение."
+
+msgid "The page you are looking for does not exist or has been moved."
+msgstr "Страница, которую вы ищете, не существует или была перемещена."
+
+msgid "The tour starts from the first point."
+msgstr "Тур начинается с первой точки."
+
+msgid "This is a regular map link. In Google Maps open Share → Embed a map and copy the HTML code."
+msgstr "Это обычная ссылка на карту. В Google Картах откройте «Поделиться» → «Встраивание карт» и скопируйте HTML-код."
+
+msgid "This username is already taken. Please choose another one."
+msgstr "Это имя пользователя уже занято. Пожалуйста, выберите другое."
+
+msgid "Title (English)"
+msgstr "Название (английский)"
+
+msgid "Title (Russian)"
+msgstr "Название (русский)"
+
+msgid "Title (Uzbek)"
+msgstr "Название (узбекский)"
+
+msgid "To write a comment, please <a href=\"%(login_url)s?next=%(path)s\">log in</a> or <a href=\"%(register_url)s\">sign up</a>."
+msgstr "Чтобы написать комментарий, <a href=\"%(login_url)s?next=%(path)s\">войдите</a> или <a href=\"%(register_url)s\">зарегистрируйтесь</a>."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Слишком много попыток. Попробуйте позже."
+
+msgid "Tour point"
+msgstr "Точка тура"
+
+msgid "Tour points"
+msgstr "Точки тура"
+
+msgid "Tour sign"
+msgstr "Метка тура"
+
+msgid "Tour signs"
+msgstr "Метки тура"
+
+msgid "Try another search or choose a different category."
+msgstr "Попробуйте другой запрос или выберите другой раздел."
+
+msgid "Turn around"
+msgstr "Обернуться"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Unblock selected users"
+msgstr "Разблокировать выбранных пользователей"
+
+msgid "Untick to hide the 3D tour page, menu item and home page block."
+msgstr "Снимите галочку, чтобы скрыть страницу 3D-тура, пункт меню и блок на главной."
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "User"
+msgstr "Пользователь"
+
+msgid "Username"
+msgstr "Имя пользователя"
+
+msgid "Username must be 3–20 characters: Latin letters, digits and underscore (_)."
+msgstr "Имя пользователя: 3–20 символов, латинские буквы, цифры и подчёркивание (_)."
+
+msgid "Username without @, e.g. marva_kitoblar"
+msgstr "Имя пользователя без @, например: marva_kitoblar"
+
+msgid "Users"
+msgstr "Пользователи"
+
+msgid "Uzbek"
+msgstr "Узбекский"
+
+msgid "Vertical (shelf → ceiling → shelf)"
+msgstr "Вертикальная (полка → потолок → полка)"
+
+msgid "View the catalog"
+msgstr "Смотреть каталог"
+
+msgid "Visible on site"
+msgstr "Показывать на сайте"
+
+msgid "Visit our store or contact our staff on Telegram or Instagram."
+msgstr "Приходите в наш магазин или свяжитесь с сотрудниками в Telegram или Instagram."
+
+msgid "Walk around our store"
+msgstr "Прогуляйтесь по нашему магазину"
+
+msgid "Walk around the Marva Kitoblar store in 3D: shelves with books and stationery."
+msgstr "Прогуляйтесь по магазину Marva Kitoblar в 3D: полки с книгами и канцтоварами."
+
+msgid "We are filling the catalog. Please check back later."
+msgstr "Мы наполняем каталог. Загляните чуть позже."
+
+msgid "We print your documents quickly and with quality."
+msgstr "Быстро и качественно распечатаем ваши документы."
+
+msgid "Welcome, %(name)s! Your account has been created."
+msgstr "Добро пожаловать, %(name)s! Ваш аккаунт создан."
+
+msgid "What awaits you at Marva"
+msgstr "Что вас ждёт в Marva"
+
+msgid "Working hours"
+msgstr "Часы работы"
+
+msgid "Working hours (English)"
+msgstr "Часы работы (английский)"
+
+msgid "Working hours (Russian)"
+msgstr "Часы работы (русский)"
+
+msgid "Working hours (Uzbek)"
+msgstr "Часы работы (узбекский)"
+
+msgid "Written"
+msgstr "Написан"
+
+msgid "You are commenting too often. Please wait a few minutes."
+msgstr "Вы комментируете слишком часто. Подождите несколько минут."
+
+msgid "You do not have permission to do this."
+msgstr "У вас нет прав на это действие."
+
+msgid "Your browser does not support 3D view."
+msgstr "Ваш браузер не поддерживает 3D-просмотр."
+
+msgid "Your comment"
+msgstr "Ваш комментарий"
+
+msgid "Your comment has been published."
+msgstr "Ваш комментарий опубликован."
+
+msgid "Zoom in"
+msgstr "Приблизить"
+
+msgid "Zoom out"
+msgstr "Отдалить"
+
+msgid "since 2022"
+msgstr "с 2022 года"
+
+msgid "%(count)d product updated."
+msgid_plural "%(count)d products updated."
+msgstr[0] "Обновлён %(count)d товар."
+msgstr[1] "Обновлено %(count)d товара."
+msgstr[2] "Обновлено %(count)d товаров."
+
+msgid "%(count)d user blocked."
+msgid_plural "%(count)d users blocked."
+msgstr[0] "Заблокирован %(count)d пользователь."
+msgstr[1] "Заблокировано %(count)d пользователя."
+msgstr[2] "Заблокировано %(count)d пользователей."
+
+msgid "%(count)d user unblocked."
+msgid_plural "%(count)d users unblocked."
+msgstr[0] "Разблокирован %(count)d пользователь."
+msgstr[1] "Разблокировано %(count)d пользователя."
+msgstr[2] "Разблокировано %(count)d пользователей."
+
+msgid "%(counter)s comment"
+msgid_plural "%(counter)s comments"
+msgstr[0] "%(counter)s комментарий"
+msgstr[1] "%(counter)s комментария"
+msgstr[2] "%(counter)s комментариев"
+
+msgid "%(counter)s result for “%(q)s”"
+msgid_plural "%(counter)s results for “%(q)s”"
+msgstr[0] "%(counter)s результат по запросу «%(q)s»"
+msgstr[1] "%(counter)s результата по запросу «%(q)s»"
+msgstr[2] "%(counter)s результатов по запросу «%(q)s»"

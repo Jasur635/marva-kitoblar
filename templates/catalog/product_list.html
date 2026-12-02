@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% load static i18n marva %}
+
+{% block title %}{% if category %}{{ category.name }}{% else %}{% translate "Catalog" %}{% endif %} — Marva Kitoblar{% endblock %}
+
+{% block content %}
+{% include "partials/back.html" with fallback=back_url %}
+<div class="page-head">
+  <div class="container">
+    <ol class="breadcrumbs">
+      <li><a href="{% url 'core:home' %}">{% translate "Home" %}</a></li>
+      <li><a href="{% url 'catalog:list' %}">{% translate "Catalog" %}</a></li>
+      {% for anc in ancestors %}<li><a href="{{ anc.get_absolute_url }}">{{ anc.name }}</a></li>{% endfor %}
+      {% if category %}<li aria-current="page">{{ category.name }}</li>{% endif %}
+    </ol>
+    <h1 class="section-title">{% if category %}{{ category.name }}{% else %}{% translate "Catalog" %}{% endif %}</h1>
+  </div>
+</div>
+
+<div class="container">
+  <div class="catalog-layout">
+    <aside class="catalog-sidebar">
+      <form class="search-box" role="search" method="get" action="">
+        <label class="visually-hidden" for="catalog-q">{% translate "Search" %}</label>
+        {% if kind %}<input type="hidden" name="kind" value="{{ kind }}">{% endif %}
+        <input id="catalog-q" type="search" name="q" value="{{ query }}" maxlength="100" placeholder="{% translate "Book title or author..." %}">
+        <button class="btn btn-primary btn-small" type="submit" aria-label="{% translate "Search" %}">{% include "partials/icons.html" with name="search" %}</button>
+      </form>
+
+      <details class="side-box cat-box" open data-collapse-mobile>
+        <summary><h2>{% translate "Categories" %}</h2></summary>
+        <nav aria-label="{% translate "Categories" %}">
+        <ul class="cat-tree">
+          <li class="root"><a href="{% url 'catalog:list' %}"{% if not category %} aria-current="page"{% endif %}>{% translate "All products" %}</a></li>
+          {% for node in tree %}
+            <li class="root">
+              <a href="{{ node.category.get_absolute_url }}"{% if category and category.pk == node.category.pk %} aria-current="page"{% endif %}>{{ node.category.name }}</a>
+              {% if node.children %}
+              <ul>
+                {% for child in node.children %}
+                  <li><a href="{{ child.get_absolute_url }}"{% if category and category.pk == child.pk %} aria-current="page"{% endif %}>{{ child.name }}</a></li>
+                {% endfor %}
+              </ul>
+              {% endif %}
+            </li>
+          {% endfor %}
+        </ul>
+        </nav>
+      </details>
+    </aside>
+
+    <div class="catalog-main">
+      <div class="kind-tabs" role="group" aria-label="{% translate "Product type" %}">
+        <a class="chip{% if not kind %} is-active{% endif %}" href="{% query_with kind=None page=None %}">{% translate "All" %}</a>
+        {% for value, label in kinds %}
+          <a class="chip{% if kind == value %} is-active{% endif %}" href="{% query_with kind=value page=None %}">{{ label }}</a>
+        {% endfor %}
+      </div>
+
+      {% if query %}
+        <p class="result-info">{% blocktranslate with q=query count counter=page_obj.paginator.count %}{{ counter }} result for “{{ q }}”{% plural %}{{ counter }} results for “{{ q }}”{% endblocktranslate %}</p>
+      {% endif %}
+
+      {% if products %}
+        <div class="product-grid cols-3">
+          {% for product in products %}{% include "partials/product_card.html" %}{% endfor %}
+        </div>
+        {% include "partials/pagination.html" with page=page_obj %}
+      {% else %}
+        <div class="empty-state">
+          <img src="{% static 'img/emblem.png' %}" alt="" width="120" height="38">
+          <h2>{% translate "Nothing found" %}</h2>
+          <p>{% translate "Try another search or choose a different category." %}</p>
+          <a class="btn btn-outline" href="{% url 'catalog:list' %}">{% translate "Back to the catalog" %}</a>
+        </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}

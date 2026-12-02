@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% translate "3D tour" %} — Marva Kitoblar{% endblock %}
+{% block meta_description %}{% translate "Walk around the Marva Kitoblar store in 3D: shelves with books and stationery." %}{% endblock %}
+
+{% block content %}
+{% url 'core:home' as home_url %}{% include "partials/back.html" with fallback=home_url %}
+<div class="container tour-page">
+  <div class="tour-head">
+    <div>
+      <div class="eyebrow">{% translate "3D tour" %}</div>
+      <h1 class="section-title">{% translate "Walk around our store" %}</h1>
+    </div>
+    <p class="tour-hint">{% translate "Drag to look around, tap the arrows to move." %}</p>
+  </div>
+
+  {% if scenes %}
+    <div class="tour-viewer" data-tour role="application" aria-label="{% translate "3D tour" %}"></div>
+    {% if scenes|length > 1 %}
+    <div class="tour-scenes" role="group" aria-label="{% translate "Tour points" %}">
+      {% for scene in scenes %}
+        <button class="chip" type="button" data-scene-id="{{ scene.pk }}" aria-pressed="false">{{ scene.title }}</button>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {{ tour_config|json_script:"tour-data" }}
+  {% else %}
+    <div class="tour-empty">
+      <img src="{% static 'img/emblem.png' %}" alt="" width="120" height="38" style="margin: 0 auto">
+      <h2 class="section-title" style="font-size: 30px">{% translate "The 3D tour is coming soon" %}</h2>
+    </div>
+  {% endif %}
+</div>
+{% endblock %}
+
+{% block extra_js %}
+{% if scenes %}<script src="{% static 'js/tour.js' %}" defer></script>{% endif %}
+{% endblock %}

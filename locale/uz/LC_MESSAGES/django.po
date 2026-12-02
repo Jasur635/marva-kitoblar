@@ -1,0 +1,730 @@
+# Marva Kitoblar — uz tarjimalari.
+# Yangi matn qo'shilsa: python manage.py makemessages -l uz, keyin compilemessages.
+
+msgid ""
+msgstr ""
+"Project-Id-Version: Marva Kitoblar\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "0 = straight ahead. Positive = up, negative = down."
+msgstr "0 = töğriga. Musbat = tepaga, manfiy = pastga."
+
+msgid "0 = the middle of the photo. Negative = left, positive = right."
+msgstr "0 = suratning örtasi. Manfiy = çapga, musbat = öngga."
+
+msgid "3D tour"
+msgstr "3D sayr"
+
+msgid "3D tour of the store. Drag to look around."
+msgstr "Dökonning 3D sayri. Atrofni köriş uçun suring."
+
+msgid "3–20 characters: Latin letters, digits and underscore (_)."
+msgstr "3–20 ta belgi: lotin harflari, raqamlar va pastki çiziq (_)."
+
+msgid "A category cannot be placed inside itself."
+msgstr "Bölimni öz içiga joylab bölmaydi."
+
+msgid "A page of this site, e.g. /#contact or /catalog/"
+msgstr "Şu saytdagi sahifa, masalan /#contact yoki /catalog/"
+
+msgid "A panorama taken with the phone's Panorama mode. Very large images are reduced automatically."
+msgstr "Telefonning «Panorama» rejimida olingan surat. Juda katta rasmlar avtomatik kiçraytiriladi."
+
+msgid "A sign cannot lead to the same point."
+msgstr "Belgi şu nuqtaning öziga olib bora olmaydi."
+
+msgid "A vertical portrait photo works best (for example 800×1000)."
+msgstr "Vertikal portret surat yaxşi körinadi (masalan, 800×1000)."
+
+msgid "Access denied"
+msgstr "Ruxsat yöq"
+
+msgid "Add your favourite book to your own library."
+msgstr "Sevimli kitobingizni öz kutubxonangizga oling."
+
+msgid "Added"
+msgstr "Qöşilgan"
+
+msgid "Address"
+msgstr "Manzil"
+
+msgid "Address (English)"
+msgstr "Manzil (inglizça)"
+
+msgid "Address (Russian)"
+msgstr "Manzil (rusça)"
+
+msgid "Address (Uzbek)"
+msgstr "Manzil (özbekça)"
+
+msgid "Address and working hours"
+msgstr "Manzil va iş vaqti"
+
+msgid "Admin panel"
+msgstr "Admin panel"
+
+msgid "Admin permissions"
+msgstr "Admin huquqlari"
+
+msgid "Advanced"
+msgstr "Qöşimça"
+
+msgid "All"
+msgstr "Barçasi"
+
+msgid "All products"
+msgstr "Barça mahsulotlar"
+
+msgid "Already have an account?"
+msgstr "Akkauntingiz bormi?"
+
+msgid "At least 6 characters."
+msgstr "Kamida 6 ta belgi."
+
+msgid "Author"
+msgstr "Muallif"
+
+msgid "Back"
+msgstr "Orqaga"
+
+msgid "Back to the catalog"
+msgstr "Katalogga qaytiş"
+
+msgid "Block selected users"
+msgstr "Tanlangan foydalanuvçilarni bloklaş"
+
+msgid "Book"
+msgstr "Kitob"
+
+msgid "Book categories"
+msgstr "Kitob bölimlari"
+
+msgid "Book sales"
+msgstr "Kitob sotuvi"
+
+msgid "Book title or author..."
+msgstr "Kitob nomi yoki muallif..."
+
+msgid "Books and stationery"
+msgstr "Kitoblar va kanselyariya"
+
+msgid "Books and stationery: sales and printing services."
+msgstr "Kitoblar va kanselyariya mollari: sotuv va çop etiş xizmati."
+
+msgid "Books and stationery: sales and printing services. Since 2022."
+msgstr "Kitoblar va kanselyariya mollari: sotuv va çop etiş xizmati. 2022-yildan beri."
+
+msgid "Call"
+msgstr "Qöngiroq"
+
+msgid "Catalog"
+msgstr "Katalog"
+
+msgid "Categories"
+msgstr "Bölimlar"
+
+msgid "Category"
+msgstr "Bölim"
+
+msgid "Choose a category."
+msgstr "Bölimni tanlang."
+
+msgid "Choose a username and a password. No phone number needed."
+msgstr "Username va parol tanlang. Telefon raqami kerak emas."
+
+msgid "Choose the point to go to."
+msgstr "Qaysi nuqtaga ötişni tanlang."
+
+msgid "Comment"
+msgstr "Izoh"
+
+msgid "Comments"
+msgstr "Izohlar"
+
+msgid "Contact"
+msgstr "Aloqa"
+
+msgid "Contacts"
+msgstr "Aloqa maʼlumotlari"
+
+msgid "Coverage (degrees)"
+msgstr "Qamrov (gradus)"
+
+msgid "Create account"
+msgstr "Akkaunt oçiş"
+
+msgid "Dates"
+msgstr "Sanalar"
+
+msgid "Delete"
+msgstr "Öçiriş"
+
+msgid "Description (English)"
+msgstr "Tavsif (inglizça)"
+
+msgid "Description (Russian)"
+msgstr "Tavsif (rusça)"
+
+msgid "Description (Uzbek)"
+msgstr "Tavsif (özbekça)"
+
+msgid "Direction (yaw)"
+msgstr "Yönaliş (yaw)"
+
+msgid "Drag to look around, tap the arrows to move."
+msgstr "Atrofni köriş uçun suring, yuriş uçun strelkalarni bosing."
+
+msgid "Edit in admin panel"
+msgstr "Admin panelda tahrirlaş"
+
+msgid "English"
+msgstr "Inglizça"
+
+msgid "Enter a link to a page of this site, starting with /"
+msgstr "Şu saytdagi sahifa havolasini / belgisi bilan boşlab yozing"
+
+msgid "Enter a valid phone number."
+msgstr "Töğri telefon raqamini kiriting."
+
+msgid "Filled in automatically if left empty."
+msgstr "Böş qoldirilsa, avtomatik töldiriladi."
+
+msgid "Footer menu"
+msgstr "Pastki menyu"
+
+msgid "For books. Leave empty for stationery."
+msgstr "Kitoblar uçun. Kanselyariya uçun böş qoldiring."
+
+msgid "Full name"
+msgstr "Ismi-şarifi"
+
+msgid "Full screen"
+msgstr "Töliq ekran"
+
+msgid "Get in touch"
+msgstr "Biz bilan boğlaning"
+
+msgid "Go to another point"
+msgstr "Boşqa nuqtaga ötiş"
+
+msgid "Go to home page"
+msgstr "Boş sahifaga ötiş"
+
+msgid "Go to point"
+msgstr "Ötiladigan nuqta"
+
+msgid "Height (pitch)"
+msgstr "Balandlik (pitch)"
+
+msgid "Hello"
+msgstr "Salom"
+
+msgid "Hidden from site"
+msgstr "Saytda yaşirilgan"
+
+msgid "Hide from site"
+msgstr "Saytdan yaşiriş"
+
+msgid "Hide selected comments"
+msgstr "Tanlangan izohlarni yaşiriş"
+
+msgid "Home"
+msgstr "Boş sahifa"
+
+msgid "Horizontal (look around)"
+msgstr "Gorizontal (atrofga aylanib köriş)"
+
+msgid "How many degrees the panorama covers: 360 = a full circle, 180 = half. If the picture looks stretched or squeezed, adjust this number."
+msgstr "Panorama neça gradusni qamrab olgan: 360 = töliq aylana, 180 = yarmi. Rasm çözilgan yoki siqilgan körinsa, şu sonni özgartiring."
+
+msgid "How to get coordinates"
+msgstr "Koordinatalarni qanday oliş mumkin"
+
+msgid "If you have questions about books or stationery, write to us on Telegram or Instagram."
+msgstr "Kitob yoki kanselyariya mollari haqida savolingiz bölsa, Telegram yoki Instagram orqali yozing."
+
+msgid "Image"
+msgstr "Rasm"
+
+msgid "Image is too large. Maximum size is %(mb)s MB."
+msgstr "Rasm juda katta. Eng köpi bilan %(mb)s MB bölişi mumkin."
+
+msgid "In Google Maps: Share → Embed a map → Copy HTML, then paste it here. Leave empty to hide the map."
+msgstr "Google Maps'da: Ulaşiş → Xaritani joylaştiriş → HTML'ni nusxalaş, keyin şu yerga qöying. Xaritani yaşiriş uçun böş qoldiring."
+
+msgid "In stock"
+msgstr "Bor"
+
+msgid "In the same category"
+msgstr "Şu bölimdagi boşqa mahsulotlar"
+
+msgid "Instagram"
+msgstr "Instagram"
+
+msgid "Interested in this item?"
+msgstr "Bu mahsulot bilan qiziqdingizmi?"
+
+msgid "Label (English)"
+msgstr "Yozuv (inglizça)"
+
+msgid "Label (Russian)"
+msgstr "Yozuv (rusça)"
+
+msgid "Label (Uzbek)"
+msgstr "Yozuv (özbekça)"
+
+msgid "Language"
+msgstr "Til"
+
+msgid "Link name"
+msgstr "Havola nomi"
+
+msgid "Loading..."
+msgstr "Yuklanmoqda..."
+
+msgid "Log in"
+msgstr "Kiriş"
+
+msgid "Log in to write comments about books."
+msgstr "Kitoblar haqida izoh yoziş uçun kiring."
+
+msgid "Log out"
+msgstr "Çiqiş"
+
+msgid "Main menu"
+msgstr "Asosiy menyu"
+
+msgid "Map"
+msgstr "Xarita"
+
+msgid "Map embed link"
+msgstr "Xarita havolasi"
+
+msgid "Mark as in stock"
+msgstr "«Bor» deb belgilaş"
+
+msgid "Mark as out of stock"
+msgstr "«Tugagan» deb belgilaş"
+
+msgid "Mark as sold"
+msgstr "«Sotilgan» deb belgilaş"
+
+msgid "Marva Kitoblar"
+msgstr ""
+
+msgid "Marva Kitoblar — books and stationery"
+msgstr "Marva Kitoblar — kitoblar va kanselyariya"
+
+msgid "Marva Kitoblar — home page"
+msgstr "Marva Kitoblar — boş sahifa"
+
+msgid "Menu"
+msgstr "Menyu"
+
+msgid "Move the phone to look around"
+msgstr "Telefonni burib atrofni köriş"
+
+msgid "Name"
+msgstr "Nomi"
+
+msgid "Name (English)"
+msgstr "Nomi (inglizça)"
+
+msgid "Name (Russian)"
+msgstr "Nomi (rusça)"
+
+msgid "Name (Uzbek)"
+msgstr "Nomi (özbekça)"
+
+msgid "New arrivals"
+msgstr "Yangi kelgan kitoblar"
+
+msgid "New books are coming soon"
+msgstr "Yangi kitoblar tez orada"
+
+msgid "Next page"
+msgstr "Keyingi sahifa"
+
+msgid "No account yet?"
+msgstr "Akkauntingiz yöqmi?"
+
+msgid "No comments yet. Be the first!"
+msgstr "Hali izoh yöq. Birinçi bölib yozing!"
+
+msgid "No image uploaded yet."
+msgstr "Hali rasm yuklanmagan."
+
+msgid "No photo uploaded yet."
+msgstr "Hali surat yuklanmagan."
+
+msgid "Notebooks, pens, folders and other study supplies."
+msgstr "Daftar, ruçka, papka va öqiş uçun boşqa kerakli mollar."
+
+msgid "Nothing found"
+msgstr "Heç narsa topilmadi"
+
+msgid "On site"
+msgstr "Saytda"
+
+msgid "Open"
+msgstr "Oçiş"
+
+msgid "Open a catalog category"
+msgstr "Katalog bölimini oçiş"
+
+msgid "Open a page"
+msgstr "Sahifani oçiş"
+
+msgid "Open this point on the site while logged in as admin and click (without dragging) on the place where the sign should be. The yaw and pitch numbers appear at the bottom and are copied automatically."
+msgstr "Admin sifatida kirgan holda şu nuqtani saytda oçing va belgi turişi kerak bölgan joyni bosing (surmasdan). Pastda yaw va pitch raqamlari çiqadi va avtomatik nusxalanadi."
+
+msgid "Order"
+msgstr "Tartib raqami"
+
+msgid "Our services"
+msgstr "Xizmatlarimiz"
+
+msgid "Our staff"
+msgstr "Xodimlarimiz"
+
+msgid "Our team"
+msgstr "Jamoamiz"
+
+msgid "Out of stock"
+msgstr "Tugagan"
+
+msgid "Page link"
+msgstr "Sahifa havolasi"
+
+msgid "Page not found"
+msgstr "Sahifa topilmadi"
+
+msgid "Pages"
+msgstr "Sahifalar"
+
+msgid "Panorama"
+msgstr "Panorama"
+
+msgid "Panorama type"
+msgstr "Panorama turi"
+
+msgid "Parent category"
+msgstr "Yuqori bölim"
+
+msgid "Phone"
+msgstr "Telefon"
+
+msgid "Photo"
+msgstr "Surat"
+
+msgid "Point:"
+msgstr "Nuqta:"
+
+msgid "Position"
+msgstr "Lavozim"
+
+msgid "Position (English)"
+msgstr "Lavozim (inglizça)"
+
+msgid "Position (Russian)"
+msgstr "Lavozim (rusça)"
+
+msgid "Position (Uzbek)"
+msgstr "Lavozim (özbekça)"
+
+msgid "Preview"
+msgstr "Köriniş"
+
+msgid "Previous page"
+msgstr "Oldingi sahifa"
+
+msgid "Printing"
+msgstr "Çop etiş"
+
+msgid "Product"
+msgstr "Mahsulot"
+
+msgid "Product type"
+msgstr "Mahsulot turi"
+
+msgid "Products"
+msgstr "Mahsulotlar"
+
+msgid "Publish comment"
+msgstr "Izohni joylaş"
+
+msgid "Russian"
+msgstr "Rusça"
+
+msgid "Search"
+msgstr "Qidiriş"
+
+msgid "See all"
+msgstr "Barçasini köriş"
+
+msgid "See our shelves before you visit: look around, move between the sections and open the catalog right from the shelf."
+msgstr "Kelişdan oldin javonlarimizni köring: atrofga qarang, bölimlar orasida yuring va katalogni töğridan-töğri javondan oçing."
+
+msgid "Services"
+msgstr "Xizmatlar"
+
+msgid "Share your opinion about this book..."
+msgstr "Bu kitob haqidagi fikringizni yozing..."
+
+msgid "Show 3D tour on site"
+msgstr "3D sayrni saytda körsatiş"
+
+msgid "Show on site"
+msgstr "Saytda körsatiş"
+
+msgid "Show selected comments"
+msgstr "Tanlangan izohlarni körsatiş"
+
+msgid "Sign"
+msgstr "Belgi"
+
+msgid "Sign up"
+msgstr "Röyxatdan ötiş"
+
+msgid "Signs"
+msgstr "Belgilar"
+
+msgid "Signs on this panorama (arrows and links)"
+msgstr "Şu panoramadagi belgilar (strelkalar va havolalar)"
+
+msgid "Site settings"
+msgstr "Sayt sozlamalari"
+
+msgid "Skip to content"
+msgstr "Asosiy qismga ötiş"
+
+msgid "Sold"
+msgstr "Sotilgan"
+
+msgid "Staff"
+msgstr "Xodimlar"
+
+msgid "Staff member"
+msgstr "Xodim"
+
+msgid "Staff members"
+msgstr "Xodimlar"
+
+msgid "Start direction (yaw)"
+msgstr "Boşlanğiç yönaliş (yaw)"
+
+msgid "Start the 3D tour"
+msgstr "3D sayrni boşlaş"
+
+msgid "Start tilt (pitch)"
+msgstr "Boşlanğiç qiyalik (pitch)"
+
+msgid "Starting view"
+msgstr "Boşlanğiç köriniş"
+
+msgid "Stationery"
+msgstr "Kanselyariya"
+
+msgid "Status"
+msgstr "Holati"
+
+msgid "Subcategories"
+msgstr "Içki bölimlar"
+
+msgid "Subcategory"
+msgstr "Içki bölim"
+
+msgid "Tagline"
+msgstr "Şior"
+
+msgid "Tagline (English)"
+msgstr "Şior (inglizça)"
+
+msgid "Tagline (Russian)"
+msgstr "Şior (rusça)"
+
+msgid "Tagline (Uzbek)"
+msgstr "Şior (özbekça)"
+
+msgid "Telegram"
+msgstr "Telegram"
+
+msgid "The 3D tour is coming soon"
+msgstr "3D sayr tez orada"
+
+msgid "The comment has been deleted."
+msgstr "Izoh öçirildi."
+
+msgid "The comment is too short."
+msgstr "Izoh juda qisqa."
+
+msgid "The image could not be loaded."
+msgstr "Rasmni yuklab bölmadi."
+
+msgid "The page you are looking for does not exist or has been moved."
+msgstr "Siz izlayotgan sahifa mavjud emas yoki boşqa joyga köçirilgan."
+
+msgid "The tour starts from the first point."
+msgstr "Sayr birinçi nuqtadan boşlanadi."
+
+msgid "This is a regular map link. In Google Maps open Share → Embed a map and copy the HTML code."
+msgstr "Bu oddiy xarita havolasi. Google Maps'da Ulaşiş → Xaritani joylaştiriş bölimini oçib, HTML kodni nusxalang."
+
+msgid "This username is already taken. Please choose another one."
+msgstr "Bu username band. Iltimos, boşqasini tanlang."
+
+msgid "Title (English)"
+msgstr "Nomi (inglizça)"
+
+msgid "Title (Russian)"
+msgstr "Nomi (rusça)"
+
+msgid "Title (Uzbek)"
+msgstr "Nomi (özbekça)"
+
+msgid "To write a comment, please <a href=\"%(login_url)s?next=%(path)s\">log in</a> or <a href=\"%(register_url)s\">sign up</a>."
+msgstr "Izoh yoziş uçun <a href=\"%(login_url)s?next=%(path)s\">kiring</a> yoki <a href=\"%(register_url)s\">röyxatdan öting</a>."
+
+msgid "Too many attempts. Please try again later."
+msgstr "Urinişlar juda köp. Birozdan keyin qayta urinib köring."
+
+msgid "Tour point"
+msgstr "Sayr nuqtasi"
+
+msgid "Tour points"
+msgstr "Sayr nuqtalari"
+
+msgid "Tour sign"
+msgstr "Sayr belgisi"
+
+msgid "Tour signs"
+msgstr "Sayr belgilari"
+
+msgid "Try another search or choose a different category."
+msgstr "Boşqa söz bilan qidiring yoki boşqa bölimni tanlang."
+
+msgid "Turn around"
+msgstr "Orqaga qaraş"
+
+msgid "Type"
+msgstr "Turi"
+
+msgid "Unblock selected users"
+msgstr "Tanlangan foydalanuvçilarni blokdan çiqariş"
+
+msgid "Untick to hide the 3D tour page, menu item and home page block."
+msgstr "3D sayr sahifasi, menyudagi band va boş sahifadagi blokni yaşiriş uçun belgini oling."
+
+msgid "Updated"
+msgstr "Yangilangan"
+
+msgid "User"
+msgstr "Foydalanuvçi"
+
+msgid "Username"
+msgstr "Username"
+
+msgid "Username must be 3–20 characters: Latin letters, digits and underscore (_)."
+msgstr "Username 3–20 ta belgidan iborat bölişi kerak: lotin harflari, raqamlar va pastki çiziq (_)."
+
+msgid "Username without @, e.g. marva_kitoblar"
+msgstr "Username @ belgisisiz, masalan: marva_kitoblar"
+
+msgid "Users"
+msgstr "Foydalanuvçilar"
+
+msgid "Uzbek"
+msgstr "Özbekça"
+
+msgid "Vertical (shelf → ceiling → shelf)"
+msgstr "Vertikal (javon → şift → javon)"
+
+msgid "View the catalog"
+msgstr "Katalogni köriş"
+
+msgid "Visible on site"
+msgstr "Saytda körinadi"
+
+msgid "Visit our store or contact our staff on Telegram or Instagram."
+msgstr "Dökonimizga keling yoki xodimlarimiz bilan Telegram yoki Instagram orqali boğlaning."
+
+msgid "Walk around our store"
+msgstr "Dökonimizni aylanib çiqing"
+
+msgid "Walk around the Marva Kitoblar store in 3D: shelves with books and stationery."
+msgstr "Marva Kitoblar dökonini 3D formatda aylanib çiqing: kitob va kanselyariya javonlari."
+
+msgid "We are filling the catalog. Please check back later."
+msgstr "Katalogni töldiryapmiz. Birozdan keyin qayta kiring."
+
+msgid "We print your documents quickly and with quality."
+msgstr "Hujjatlaringizni tez va sifatli çop etib beramiz."
+
+msgid "Welcome, %(name)s! Your account has been created."
+msgstr "Xuş kelibsiz, %(name)s! Akkauntingiz oçildi."
+
+msgid "What awaits you at Marva"
+msgstr "Marvada sizni nimalar kutadi"
+
+msgid "Working hours"
+msgstr "Iş vaqti"
+
+msgid "Working hours (English)"
+msgstr "Iş vaqti (inglizça)"
+
+msgid "Working hours (Russian)"
+msgstr "Iş vaqti (rusça)"
+
+msgid "Working hours (Uzbek)"
+msgstr "Iş vaqti (özbekça)"
+
+msgid "Written"
+msgstr "Yozilgan"
+
+msgid "You are commenting too often. Please wait a few minutes."
+msgstr "Juda tez-tez izoh yozyapsiz. Bir neça daqiqa kuting."
+
+msgid "You do not have permission to do this."
+msgstr "Bu amalni bajarişga ruxsatingiz yöq."
+
+msgid "Your browser does not support 3D view."
+msgstr "Brauzeringiz 3D körinişni qöllab-quvvatlamaydi."
+
+msgid "Your comment"
+msgstr "Izohingiz"
+
+msgid "Your comment has been published."
+msgstr "Izohingiz joylandi."
+
+msgid "Zoom in"
+msgstr "Yaqinlaştiriş"
+
+msgid "Zoom out"
+msgstr "Uzoqlaştiriş"
+
+msgid "since 2022"
+msgstr "2022-yildan beri"
+
+msgid "%(count)d product updated."
+msgid_plural "%(count)d products updated."
+msgstr[0] "%(count)d ta mahsulot yangilandi."
+
+msgid "%(count)d user blocked."
+msgid_plural "%(count)d users blocked."
+msgstr[0] "%(count)d ta foydalanuvçi bloklandi."
+
+msgid "%(count)d user unblocked."
+msgid_plural "%(count)d users unblocked."
+msgstr[0] "%(count)d ta foydalanuvçi blokdan çiqarildi."
+
+msgid "%(counter)s comment"
+msgid_plural "%(counter)s comments"
+msgstr[0] "%(counter)s ta izoh"
+
+msgid "%(counter)s result for “%(q)s”"
+msgid_plural "%(counter)s results for “%(q)s”"
+msgstr[0] "«%(q)s» böyiça %(counter)s ta natija"

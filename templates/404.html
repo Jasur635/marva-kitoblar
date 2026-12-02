@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Page not found" %} — Marva Kitoblar{% endblock %}
+{% block content %}
+<div class="error-page girih-light">
+  <div class="code">404</div>
+  <h1>{% translate "Page not found" %}</h1>
+  <p>{% translate "The page you are looking for does not exist or has been moved." %}</p>
+  <a class="btn btn-primary" href="{% url 'core:home' %}">{% translate "Go to home page" %}</a>
+</div>
+{% endblock %}

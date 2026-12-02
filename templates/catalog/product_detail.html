@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% load static i18n marva %}
+
+{% block title %}{{ product.title }}{% if product.author %} — {{ product.author }}{% endif %} | Marva Kitoblar{% endblock %}
+{% block meta_description %}{{ product.description|truncatechars:160 }}{% endblock %}
+{% block og_title %}{{ product.title }}{% endblock %}
+{% block og_image %}{% if product.image %}{{ request.scheme }}://{{ request.get_host }}{{ product.image.url }}{% else %}{{ block.super }}{% endif %}{% endblock %}
+
+{% block content %}
+{% include "partials/back.html" with fallback=back_url %}
+<div class="container">
+  <div class="product-page">
+    <div>
+      {% include "partials/cover.html" with product=product %}
+    </div>
+
+    <div class="product-info">
+      <ol class="breadcrumbs">
+        <li><a href="{% url 'catalog:list' %}">{% translate "Catalog" %}</a></li>
+        {% for anc in ancestors %}<li><a href="{{ anc.get_absolute_url }}">{{ anc.name }}</a></li>{% endfor %}
+      </ol>
+      <h1>{{ product.title }}</h1>
+      {% if product.author %}<div class="author">{{ product.author }}</div>{% endif %}
+
+      <div class="product-facts">
+        <span class="badge badge-{{ product.status }}">{{ product.get_status_display }}</span>
+        <span>{{ product.get_kind_display }}</span>
+        <a href="#comments">{% blocktranslate count counter=comment_total %}{{ counter }} comment{% plural %}{{ counter }} comments{% endblocktranslate %}</a>
+        {% if not product.is_published %}<span class="badge badge-sold">{% translate "Hidden from site" %}</span>{% endif %}
+      </div>
+
+      {% if product.description %}
+        <div class="product-body">{{ product.description|linebreaks }}</div>
+      {% endif %}
+
+      <div class="interest-box">
+        <h2>{% translate "Interested in this item?" %}</h2>
+        <p>{% translate "Visit our store or contact our staff on Telegram or Instagram." %}</p>
+        <div class="contact-actions">
+          {% if site_settings.telegram %}<a class="btn brand-tg" href="{{ site_settings.telegram_url }}" target="_blank" rel="noopener">{% include "partials/icons.html" with name="tg-fill" %}Telegram</a>{% endif %}
+          {% if site_settings.instagram %}<a class="btn brand-ig" href="{{ site_settings.instagram_url }}" target="_blank" rel="noopener">{% include "partials/icons.html" with name="instagram" %}Instagram</a>{% endif %}
+          {% if site_settings.phone %}<a class="btn brand-ph" href="{{ site_settings.phone_url }}">{% include "partials/icons.html" with name="ph-fill" %}{% translate "Call" %}</a>{% endif %}
+          <a class="btn btn-outline" href="{% url 'core:home' %}#staff">{% translate "Our staff" %}</a>
+        </div>
+      </div>
+
+      {% if user.is_staff %}
+        <p><a href="{% url 'admin:catalog_product_change' product.pk %}">{% translate "Edit in admin panel" %}</a></p>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<section class="comments girih-light bordered-y" id="comments" aria-labelledby="comments-title">
+  <div class="container">
+    <div class="comments-inner">
+      <h2 class="section-title" id="comments-title" style="margin-bottom: 24px">{% translate "Comments" %} <span style="color: var(--gold-text); font-size: .7em">({{ comment_total }})</span></h2>
+
+      {% if user.is_authenticated %}
+        <form class="comment-form" method="post" action="{{ product.get_absolute_url }}#comments">
+          {% csrf_token %}
+          <label for="{{ form.text.id_for_label }}"><strong>{{ form.text.label }}</strong></label>
+          {{ form.text }}
+          {{ form.text.errors }}
+          {% if form.non_field_errors %}<div class="form-errors">{{ form.non_field_errors }}</div>{% endif %}
+          <div><button class="btn btn-primary" type="submit">{% translate "Publish comment" %}</button></div>
+        </form>
+      {% else %}
+        <div class="login-prompt">
+          {% url 'accounts:login' as login_url %}{% url 'accounts:register' as register_url %}
+          {% blocktranslate with path=request.get_full_path|urlencode %}To write a comment, please <a href="{{ login_url }}?next={{ path }}">log in</a> or <a href="{{ register_url }}">sign up</a>.{% endblocktranslate %}
+        </div>
+      {% endif %}
+
+      {% if comments_page.object_list %}
+        <ul class="comment-list">
+          {% for comment in comments_page.object_list %}
+          <li class="comment" id="comment-{{ comment.pk }}">
+            <div class="comment-head">
+              <div class="comment-author"><span class="avatar" aria-hidden="true">{{ comment.user.username|first }}</span>{{ comment.user.username }}</div>
+              <time datetime="{{ comment.created_at|date:'c' }}">{{ comment.created_at|date:"d.m.Y, H:i" }}</time>
+            </div>
+            <p class="comment-text">{{ comment.text }}</p>
+            {% if comment.user_id == user.pk or user.is_staff %}
+            <div class="comment-actions">
+              <form method="post" action="{% url 'catalog:comment_delete' comment.pk %}">{% csrf_token %}
+                <button class="btn-link" type="submit">{% translate "Delete" %}</button>
+              </form>
+            </div>
+            {% endif %}
+          </li>
+          {% endfor %}
+        </ul>
+        {% include "partials/pagination.html" with page=comments_page anchor="#comments" %}
+      {% else %}
+        <p>{% translate "No comments yet. Be the first!" %}</p>
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+{% if related %}
+<section class="section" aria-labelledby="related-title">
+  <div class="container">
+    <div class="section-head split">
+      <h2 class="section-title" id="related-title">{% translate "In the same category" %}</h2>
+      <a href="{{ product.category.get_absolute_url }}">{% translate "See all" %} →</a>
+    </div>
+    <div class="product-grid">
+      {% for product in related %}{% include "partials/product_card.html" %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+{% endblock %}

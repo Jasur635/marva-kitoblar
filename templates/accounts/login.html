@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% load static i18n %}
+
+{% block title %}{% translate "Log in" %} — Marva Kitoblar{% endblock %}
+
+{% block content %}
+<div class="auth-wrap girih-light">
+  {% url 'core:home' as home_url %}{% include "partials/back.html" with fallback=home_url %}
+  <div class="auth-card">
+    <img class="emblem" src="{% static 'img/emblem.png' %}" alt="" width="110" height="35">
+    <h1>{% translate "Log in" %}</h1>
+    <p class="lead">{% translate "Log in to write comments about books." %}</p>
+
+    <form class="auth-form" method="post" novalidate>
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ next }}">
+      {% if form.non_field_errors %}<div class="form-errors">{{ form.non_field_errors }}</div>{% endif %}
+      {% for field in form %}
+        <div class="form-field">
+          <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+          {{ field }}
+          {{ field.errors }}
+        </div>
+      {% endfor %}
+      <button class="btn btn-primary" type="submit">{% translate "Log in" %}</button>
+    </form>
+
+    <p class="auth-switch">{% translate "No account yet?" %} <a href="{% url 'accounts:register' %}{% if next %}?next={{ next|urlencode }}{% endif %}">{% translate "Sign up" %}</a></p>
+  </div>
+</div>
+{% endblock %}

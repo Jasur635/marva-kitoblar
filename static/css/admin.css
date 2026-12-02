@@ -1,0 +1,62 @@
+/* Marva Kitoblar — Django admin panelini sayt uslubiga moslash.
+   Panel doim bitta (Marva) mavzusida ko'rinadi, shuning uchun tungi rejim tugmasi yashirilgan. */
+.theme-toggle { display: none !important; }
+
+:root,
+html[data-theme="light"],
+html[data-theme="dark"],
+html[data-theme="auto"] {
+  color-scheme: light;
+  --primary: #5D4029;
+  --secondary: #2E1F14;
+  --accent: #DABA86;
+  --primary-fg: #F4ECDD;
+  --body-fg: #3B2A1C;
+  --body-bg: #FBF7EF;
+  --body-quiet-color: #6B5442;
+  --body-loud-color: #2E1F14;
+  --header-color: #E9DCC4;
+  --header-branding-color: #DABA86;
+  --header-bg: #2E1F14;
+  --header-link-color: #F4ECDD;
+  --breadcrumbs-fg: #E9DCC4;
+  --breadcrumbs-link-fg: #F4ECDD;
+  --breadcrumbs-bg: #5D4029;
+  --link-fg: #7A5C33;
+  --link-hover-color: #2E1F14;
+  --link-selected-fg: #2E1F14;
+  --hairline-color: #E3D4B8;
+  --border-color: #D9C6A3;
+  --selected-bg: #F1E6D0;
+  --selected-row: #FFF6E3;
+  --button-fg: #F4ECDD;
+  --button-bg: #5D4029;
+  --button-hover-bg: #2E1F14;
+  --default-button-bg: #2E1F14;
+  --default-button-hover-bg: #000;
+  --close-button-bg: #8A7560;
+  --close-button-hover-bg: #5A4636;
+  --darkened-bg: #F4ECDD;
+  --object-tools-bg: #7A5C33;
+  --object-tools-hover-bg: #2E1F14;
+  --message-success-bg: #D6EBE6;
+  --message-warning-bg: #F1DDB5;
+  --message-error-bg: #F2D6D0;
+  --font-family-primary: "Lora", Georgia, serif;
+}
+
+#header { border-bottom: 2px solid #AD8F68; }
+.marva-brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; }
+.marva-brand img { height: 40px; width: auto; }
+.marva-brand span {
+  font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600;
+  color: #DABA86; border-left: 1px solid #6E5232; padding-left: 14px;
+}
+#content h1, .module h2, .module caption, .inline-group h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+#content h1 { font-size: 30px; font-weight: 700; color: #2E1F14; }
+.module h2, .module caption, .inline-group h2 { font-size: 17px; font-weight: 700; letter-spacing: .02em; }
+.module { border-radius: 8px; overflow: hidden; }
+.button, input[type=submit], input[type=button], .submit-row input, a.button { border-radius: 6px; }
+#changelist-filter h2 { background: #5D4029; color: #F4ECDD; }

@@ -1,0 +1,15 @@
+{% load i18n marva %}{% if page.has_other_pages %}
+<nav aria-label="{% translate "Pages" %}">
+  <ul class="pagination">
+    {% if page.has_previous %}<li><a href="{% query_with page=page.previous_page_number %}{{ anchor }}" aria-label="{% translate "Previous page" %}">‹</a></li>{% endif %}
+    {% for num in page.paginator.page_range %}
+      {% if num == page.number %}
+        <li><span aria-current="page">{{ num }}</span></li>
+      {% elif num > page.number|add:"-3" and num < page.number|add:"3" %}
+        <li><a href="{% query_with page=num %}{{ anchor }}">{{ num }}</a></li>
+      {% endif %}
+    {% endfor %}
+    {% if page.has_next %}<li><a href="{% query_with page=page.next_page_number %}{{ anchor }}" aria-label="{% translate "Next page" %}">›</a></li>{% endif %}
+  </ul>
+</nav>
+{% endif %}

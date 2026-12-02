@@ -1,0 +1,15 @@
+{% load i18n marva %}
+<article class="product-card">
+  {% include "partials/cover.html" with product=product %}
+  <div class="product-meta">
+    <span class="badge badge-{{ product.status }}">{{ product.get_status_display }}</span>
+    <span>{{ product.category.name }}</span>
+  </div>
+  <h3><a href="{{ product.get_absolute_url }}">{{ product.title }}</a></h3>
+  {% if product.author %}<div class="product-author">{{ product.author }}</div>{% endif %}
+  {% if product.description %}<p class="product-desc">{{ product.description }}</p>{% endif %}
+  <div class="product-foot">
+    {% include "partials/icons.html" with name="comment" %}
+    {% blocktranslate count counter=product.comment_count|default:0 %}{{ counter }} comment{% plural %}{{ counter }} comments{% endblocktranslate %}
+  </div>
+</article>

@@ -1,0 +1,96 @@
+{% load static i18n %}<!doctype html>
+{% get_current_language as LANGUAGE_CODE %}{% get_available_languages as LANGUAGES %}
+<html lang="{{ LANGUAGE_CODE }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% translate "Marva Kitoblar — books and stationery" %}{% endblock %}</title>
+  <meta name="description" content="{% block meta_description %}{% translate "Books and stationery: sales and printing services. Since 2022." %}{% endblock %}">
+  <meta name="theme-color" content="#2E1F14">
+  <meta property="og:site_name" content="Marva Kitoblar">
+  <meta property="og:title" content="{% block og_title %}Marva Kitoblar{% endblock %}">
+  <meta property="og:image" content="{% block og_image %}{{ request.scheme }}://{{ request.get_host }}{% static 'img/logo_original.png' %}{% endblock %}">
+  <link rel="icon" type="image/png" href="{% static 'img/emblem.png' %}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Lora:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="{% static 'css/marva.css' %}">
+  {% block extra_head %}{% endblock %}
+</head>
+<body>
+<a class="skip-link" href="#main">{% translate "Skip to content" %}</a>
+
+<div class="topbar">
+  <div class="container">
+    <span>{% translate "Books and stationery" %} · {% translate "since 2022" %}</span>
+    <form class="lang-switch" action="{% url 'set_language' %}" method="post" aria-label="{% translate "Language" %}">
+      {% csrf_token %}
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      {% for code, label in LANGUAGES %}
+        <button type="submit" name="language" value="{{ code }}" lang="{{ code }}" title="{{ label }}"{% if code == LANGUAGE_CODE %} aria-current="true"{% endif %}>{% if code == "uz" %}ÖZ{% else %}{{ code|upper }}{% endif %}</button>
+      {% endfor %}
+    </form>
+  </div>
+</div>
+
+{% with url_name=request.resolver_match.url_name ns=request.resolver_match.namespace %}
+<header class="site-header" data-site-header>
+  <div class="container">
+    <a class="brand" href="{% url 'core:home' %}" aria-label="{% translate "Marva Kitoblar — home page" %}">
+      <img src="{% static 'img/wordmark.png' %}" alt="Marva Kitoblar" width="160" height="53">
+    </a>
+    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav">
+      {% include "partials/icons.html" with name="menu" %}<span class="visually-hidden">{% translate "Menu" %}</span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="{% translate "Main menu" %}">
+      <a href="{% url 'core:home' %}"{% if ns == "core" %} aria-current="page"{% endif %}>{% translate "Home" %}</a>
+      <a href="{% url 'catalog:list' %}"{% if ns == "catalog" %} aria-current="page"{% endif %}>{% translate "Catalog" %}</a>
+      <a href="{% url 'core:home' %}#services">{% translate "Services" %}</a>
+      {% if site_settings.show_tour %}<a href="{% url 'tour:index' %}"{% if ns == "tour" %} aria-current="page"{% endif %}>{% translate "3D tour" %}</a>{% endif %}
+      <a href="{% url 'core:home' %}#staff">{% translate "Staff" %}</a>
+      <a href="{% url 'core:home' %}#contact">{% translate "Contact" %}</a>
+    </nav>
+    <div class="header-actions">
+      {% if user.is_authenticated %}
+        <span class="user-chip">{% translate "Hello" %}, <strong>{{ user.username }}</strong></span>
+        {% if user.is_staff %}<a class="btn btn-outline btn-small" href="{% url 'admin:index' %}">{% translate "Admin panel" %}</a>{% endif %}
+        <form action="{% url 'accounts:logout' %}" method="post">{% csrf_token %}
+          <button class="btn btn-outline btn-small" type="submit">{% translate "Log out" %}</button>
+        </form>
+      {% else %}
+        <a class="btn btn-outline" href="{% url 'accounts:login' %}?next={{ request.get_full_path|urlencode }}">{% translate "Log in" %}</a>
+        <a class="btn btn-primary" href="{% url 'accounts:register' %}">{% translate "Sign up" %}</a>
+      {% endif %}
+    </div>
+  </div>
+</header>
+{% endwith %}
+
+{% if messages %}
+<ul class="messages" role="status">
+  {% for message in messages %}<li class="{{ message.tags }}">{{ message }}</li>{% endfor %}
+</ul>
+{% endif %}
+
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <img src="{% static 'img/logo_light.png' %}" alt="Marva Kitoblar" width="118" height="64">
+    <nav class="footer-nav" aria-label="{% translate "Footer menu" %}">
+      <a href="{% url 'catalog:list' %}">{% translate "Catalog" %}</a>
+      <a href="{% url 'core:home' %}#services">{% translate "Services" %}</a>
+      {% if site_settings.show_tour %}<a href="{% url 'tour:index' %}">{% translate "3D tour" %}</a>{% endif %}
+      <a href="{% url 'core:home' %}#staff">{% translate "Staff" %}</a>
+      <a href="{% url 'core:home' %}#contact">{% translate "Contact" %}</a>
+    </nav>
+    <div>© {% now "Y" %} Marva Kitoblar · {% translate "since 2022" %}</div>
+  </div>
+</footer>
+
+<script src="{% static 'js/marva.js' %}" defer></script>
+{% block extra_js %}{% endblock %}
+</body>
+</html>

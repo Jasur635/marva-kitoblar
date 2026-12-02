@@ -1,0 +1,11 @@
+{% load marva %}{% if product.image %}
+<div class="cover has-image"><img src="{{ product.image.url }}" alt="{{ product.title }}" loading="lazy" width="300" height="400"></div>
+{% else %}
+<div class="cover" style="background: {{ product|cover_color }}" aria-hidden="true">
+  <div class="cover-frame">
+    <div class="cover-title">{{ product.title }}</div>
+    <div class="cover-rule"></div>
+    {% if product.author %}<div class="cover-author">{{ product.author }}</div>{% endif %}
+  </div>
+</div>
+{% endif %}

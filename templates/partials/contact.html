@@ -1,0 +1,25 @@
+{% load i18n marva %}
+<section class="contact girih-dark" id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div>
+      <div class="eyebrow">{% translate "Contact" %}</div>
+      <h2 class="section-title" id="contact-title">{% translate "Get in touch" %}</h2>
+      <p>{% translate "If you have questions about books or stationery, write to us on Telegram or Instagram." %}</p>
+      <div class="contact-actions">
+        {% if site_settings.telegram %}<a class="btn brand-tg" href="{{ site_settings.telegram_url }}" target="_blank" rel="noopener">{% include "partials/icons.html" with name="tg-fill" %}Telegram</a>{% endif %}
+        {% if site_settings.instagram %}<a class="btn brand-ig" href="{{ site_settings.instagram_url }}" target="_blank" rel="noopener">{% include "partials/icons.html" with name="instagram" %}Instagram</a>{% endif %}
+        {% if site_settings.phone %}<a class="btn brand-ph" href="{{ site_settings.phone_url }}">{% include "partials/icons.html" with name="ph-fill" %}{% translate "Call" %}</a>{% endif %}
+      </div>
+    </div>
+    <div class="contact-card">
+      {% with address=site_settings|tr:"address" hours=site_settings|tr:"working_hours" %}
+      {% if address %}<div><div class="contact-label">{% translate "Address" %}</div><div class="contact-value">{{ address }}</div></div>{% endif %}
+      {% if hours %}<div><div class="contact-label">{% translate "Working hours" %}</div><div class="contact-value">{{ hours }}</div></div>{% endif %}
+      {% endwith %}
+      {% if site_settings.phone %}<div><div class="contact-label">{% translate "Phone" %}</div><div class="contact-value"><a href="{{ site_settings.phone_url }}" style="color: inherit">{{ site_settings.phone }}</a></div></div>{% endif %}
+      {% if site_settings.map_embed_url %}
+        <iframe class="contact-map" src="{{ site_settings.map_embed_url }}" title="{% translate "Map" %}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      {% endif %}
+    </div>
+  </div>
+</section>

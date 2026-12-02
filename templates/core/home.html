@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% load static i18n marva %}
+
+{% block content %}
+<section class="hero girih-dark" aria-labelledby="hero-title">
+  <div class="hero-arch">
+    <svg aria-hidden="true" viewBox="0 0 640 700" preserveAspectRatio="none">
+      <path d="M10 700V330Q10 130 320 10Q630 130 630 330V700" fill="#2E1F14" stroke="#AD8F68" stroke-width="2"/>
+      <path d="M28 700V336Q28 148 320 30Q612 148 612 336V700" fill="none" stroke="#AD8F68" stroke-opacity="0.5" stroke-width="1"/>
+    </svg>
+    <div class="hero-inner">
+      <div class="hero-arabic" lang="ar" dir="rtl">مروة</div>
+      <h1 id="hero-title" class="visually-hidden">Marva Kitoblar</h1>
+      <img class="hero-logo" src="{% static 'img/logo_light.png' %}" alt="Marva Kitoblar" width="300" height="162">
+      <p class="hero-tagline">{{ site_settings|tr:"tagline" }}</p>
+      <p class="hero-text">{% translate "Books and stationery: sales and printing services." %}</p>
+      <form class="search-box" role="search" action="{% url 'catalog:list' %}" method="get">
+        <label class="visually-hidden" for="hero-q">{% translate "Search" %}</label>
+        <input id="hero-q" type="search" name="q" maxlength="100" placeholder="{% translate "Book title or author..." %}">
+        <button class="btn btn-primary" type="submit">{% translate "Search" %}</button>
+      </form>
+      <a class="hero-link" href="{% url 'catalog:list' %}">{% translate "View the catalog" %} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">{% translate "Our services" %}</div>
+      <h2 class="section-title" id="services-title">{% translate "What awaits you at Marva" %}</h2>
+      <img class="section-ornament" src="{% static 'img/emblem.png' %}" alt="" width="96" height="31">
+    </div>
+    <div class="services">
+      <a class="service-card" href="{% url 'catalog:list' %}?kind=book">
+        <div class="service-icon">{% include "partials/icons.html" with name="book" %}</div>
+        <h3>{% translate "Book sales" %}</h3>
+        <p>{% translate "Add your favourite book to your own library." %}</p>
+      </a>
+      <a class="service-card" href="{% url 'catalog:list' %}?kind=stationery">
+        <div class="service-icon">{% include "partials/icons.html" with name="pen" %}</div>
+        <h3>{% translate "Stationery" %}</h3>
+        <p>{% translate "Notebooks, pens, folders and other study supplies." %}</p>
+      </a>
+      <a class="service-card" href="#contact">
+        <div class="service-icon">{% include "partials/icons.html" with name="printer" %}</div>
+        <h3>{% translate "Printing" %}</h3>
+        <p>{% translate "We print your documents quickly and with quality." %}</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+{% if tour_preview %}
+<section class="section girih-light bordered-y" id="tour" aria-labelledby="tour-title">
+  <div class="container tour-teaser">
+    <a class="tour-teaser-image" href="{% url 'tour:index' %}" aria-label="{% translate "Start the 3D tour" %}">
+      <img src="{{ tour_preview.image.url }}" alt="" loading="lazy">
+      <span class="tour-teaser-badge" aria-hidden="true">360°</span>
+    </a>
+    <div>
+      <div class="eyebrow">{% translate "3D tour" %}</div>
+      <h2 class="section-title" id="tour-title">{% translate "Walk around our store" %}</h2>
+      <p>{% translate "See our shelves before you visit: look around, move between the sections and open the catalog right from the shelf." %}</p>
+      <a class="btn btn-primary" href="{% url 'tour:index' %}">{% translate "Start the 3D tour" %} →</a>
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section{% if not tour_preview %} girih-light bordered-y{% endif %}" id="new-books" aria-labelledby="books-title">
+  <div class="container">
+    <div class="section-head split">
+      <div>
+        <div class="eyebrow">{% translate "Catalog" %}</div>
+        <h2 class="section-title" id="books-title">{% translate "New arrivals" %}</h2>
+      </div>
+      <a href="{% url 'catalog:list' %}?kind=book">{% translate "See all" %} →</a>
+    </div>
+    {% if book_categories %}
+    <nav class="chips" aria-label="{% translate "Book categories" %}">
+      <a class="chip is-active" href="{% url 'catalog:list' %}?kind=book">{% translate "All" %}</a>
+      {% for cat in book_categories %}
+        <a class="chip" href="{{ cat.get_absolute_url }}">{{ cat.name }}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+    {% if new_books %}
+      <div class="product-grid is-scroller">
+        {% for product in new_books %}{% include "partials/product_card.html" %}{% endfor %}
+      </div>
+    {% else %}
+      <div class="empty-state">
+        <img src="{% static 'img/emblem.png' %}" alt="" width="120" height="38">
+        <h2>{% translate "New books are coming soon" %}</h2>
+        <p>{% translate "We are filling the catalog. Please check back later." %}</p>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% if staff_members %}
+<section class="section{% if tour_preview %} girih-light bordered-y{% endif %}" id="staff" aria-labelledby="staff-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">{% translate "Our team" %}</div>
+      <h2 class="section-title" id="staff-title">{% translate "Our staff" %}</h2>
+    </div>
+    <div class="staff-grid">
+      {% for member in staff_members %}
+      <article class="staff-card">
+        <div class="staff-portrait">
+          <div class="staff-portrait-inner">
+            {% if member.photo %}
+              <img src="{{ member.photo.url }}" alt="{{ member.full_name }}" loading="lazy" width="300" height="375">
+            {% else %}
+              <div class="staff-placeholder girih-dark" aria-hidden="true"><span>{{ member.initials }}</span></div>
+            {% endif %}
+          </div>
+        </div>
+        <div class="staff-plaque">
+          <h3 class="staff-name">{{ member.full_name }}</h3>
+          <div class="staff-divider" aria-hidden="true"><span></span></div>
+          <div class="staff-role">{{ member.position }}</div>
+          {% if member.telegram or member.instagram or member.phone %}
+          <div class="social">
+            {% if member.telegram %}<a class="brand-tg" href="{{ member.telegram_url }}" target="_blank" rel="noopener" aria-label="Telegram: {{ member.full_name }}">{% include "partials/icons.html" with name="tg-fill" %}</a>{% endif %}
+            {% if member.instagram %}<a class="brand-ig" href="{{ member.instagram_url }}" target="_blank" rel="noopener" aria-label="Instagram: {{ member.full_name }}">{% include "partials/icons.html" with name="instagram" %}</a>{% endif %}
+            {% if member.phone %}<a class="brand-ph" href="{{ member.phone_url }}" aria-label="{% translate "Phone" %}: {{ member.phone }}">{% include "partials/icons.html" with name="ph-fill" %}</a>{% endif %}
+          </div>
+          {% endif %}
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% include "partials/contact.html" %}
+{% endblock %}
